@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Girlfriend Day, My Love 💗</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    color: white;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ff2d75 0%, transparent 25%),
+        radial-gradient(circle at 80% 30%, #7b2cff 0%, transparent 30%),
+        radial-gradient(circle at 50% 100%, #ff006e 0%, transparent 35%),
+        linear-gradient(135deg, #090014, #16002b, #05000d);
+
+    overflow-x: hidden;
+}
+
+/* STARS */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#ffb6d9 1px, transparent 1px);
+
+    background-size: 80px 80px, 130px 130px;
+    background-position: 0 0, 40px 60px;
+
+    opacity: 0.35;
+
+    animation: starsMove 20s linear infinite;
+}
+
+@keyframes starsMove {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-80px);
+    }
+}
+
+/* MAIN */
+
+.container {
+    position: relative;
+    z-index: 2;
+
+    width: min(1050px, 92%);
+
+    margin: 40px auto;
+
+    padding: 45px 35px;
+
+    border-radius: 35px;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 0 60px rgba(255,0,110,0.2),
+        inset 0 0 30px rgba(255,255,255,0.03);
+}
+
+/* TITLE */
+
+.small-title {
+    font-size: 15px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #ff9bc8;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 0;
+
+    font-size: clamp(42px, 8vw, 82px);
+
+    line-height: 1.05;
+
+    font-weight: 800;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #ffb6d9,
+        #ff4f9a,
+        #ffffff
+    );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation:
+        gradientMove 5s ease infinite,
+        titleFloat 3s ease-in-out infinite;
+
+    filter: drop-shadow(
+        0 0 15px rgba(255,0,110,0.5)
+    );
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0%;
+    }
+
+    50% {
+        background-position: 100%;
+    }
+
+    100% {
+        background-position: 0%;
+    }
+}
+
+@keyframes titleFloat {
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+.name {
+    margin-top: 20px;
+
+    font-size: 25px;
+
+    color: #ffd1e5;
+
+    text-shadow: 0 0 15px #ff3d8b;
+}
+
+.divider {
+    width: 120px;
+    height: 3px;
+
+    margin: 30px auto;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #ff3d8b,
+        transparent
+    );
+
+    box-shadow: 0 0 15px #ff3d8b;
+}
+
+/* MESSAGE */
+
+.message {
+    max-width: 850px;
+
+    margin: auto;
+
+    text-align: left;
+
+    font-size: 18px;
+
+    line-height: 1.9;
+
+    color: #f8eaf1;
+}
+
+.message p {
+    margin-bottom: 25px;
+}
+
+/* HIGHLIGHT */
+
+.highlight {
+    margin: 40px auto;
+
+    padding: 30px;
+
+    max-width: 750px;
+
+    text-align: center;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,0,110,0.18),
+            rgba(125,43,255,0.18)
+        );
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+        0 0 35px rgba(255,0,110,0.15);
+}
+
+.highlight h2 {
+    margin: 0;
+
+    font-size: clamp(25px, 5vw, 42px);
+
+    color: #ff8fbd;
+
+    text-shadow: 0 0 20px #ff247d;
+
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%,100% {
+        text-shadow: 0 0 10px #ff247d;
+    }
+
+    50% {
+        text-shadow:
+            0 0 25px #ff247d,
+            0 0 45px #ff247d;
+    }
+}
+
+/* GALLERY */
+
+.gallery-title {
+    text-align: center;
+
+    margin-top: 50px;
+    margin-bottom: 25px;
+
+    font-size: 32px;
+
+    color: #ffd1e5;
+}
+
+.gallery {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+}
+
+.photo {
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    background: rgba(255,255,255,0.05);
+
+    box-shadow:
+        0 15px 30px rgba(0,0,0,0.4);
+
+    transition: 0.4s ease;
+}
+
+.photo img {
+    width: 100%;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.5s ease;
+}
+
+.photo:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 20px 45px rgba(255,0,110,0.3);
+}
+
+.photo:hover img {
+    transform: scale(1.06);
+}
+
+/* FULL PHOTO */
+
+.full-photo {
+    grid-column: span 2;
+
+    border-radius: 28px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow:
+        0 20px 50px rgba(255,0,110,0.2);
+}
+
+.full-photo img {
+    width: 100%;
+
+    display: block;
+
+    max-height: 750px;
+
+    object-fit: contain;
+}
+
+/* FOREVER */
+
+.forever {
+    margin-top: 50px;
+
+    text-align: center;
+
+    font-size: clamp(25px, 5vw, 45px);
+
+    font-weight: bold;
+
+    color: #ff9fc8;
+
+    text-shadow:
+        0 0 10px #ff247d,
+        0 0 25px #ff247d;
+
+    animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* MUSIC */
+
+.music-box {
+    margin: 35px auto 0;
+
+    padding: 15px;
+
+    max-width: 600px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.07);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    text-align: center;
+}
+
+audio {
+    width: 100%;
+}
+
+/* FLOATING HEARTS */
+
+.floating {
+    position: fixed;
+
+    bottom: -50px;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    animation: floatUp linear forwards;
+
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg)
+            scale(0.8);
+
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateY(-115vh)
+            rotate(360deg)
+            scale(1.3);
+
+        opacity: 0;
+    }
+}
+
+/* CONFETTI */
+
+.confetti {
+    position: fixed;
+
+    top: -20px;
+
+    width: 9px;
+
+    height: 14px;
+
+    z-index: 100;
+
+    pointer-events: none;
+
+    animation: confettiFall linear forwards;
+}
+
+@keyframes confettiFall {
+    to {
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+    }
+}
+
+/* BUTTON */
+
+.celebrate {
+    display: block;
+
+    margin: 35px auto 0;
+
+    padding: 15px 35px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff247d,
+            #8d35ff
+        );
+
+    box-shadow:
+        0 0 25px rgba(255,0,110,0.4);
+
+    transition: 0.3s;
+}
+
+.celebrate:hover {
+    transform: scale(1.08);
+
+    box-shadow:
+        0 0 40px rgba(255,0,110,0.7);
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .container {
+        width: 94%;
+
+        padding: 30px 18px;
+
+        margin: 20px auto;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .full-photo {
+        grid-column: span 1;
+    }
+
+    .photo img {
+        height: 300px;
+    }
+
+    .message {
+        font-size: 16px;
+        line-height: 1.75;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+    <div class="small-title">
+        A little surprise for you ✨
+    </div>
+
+    <h1>
+        Happy<br>
+        Girlfriend Day
+    </h1>
+
+    <div class="name">
+        My Love • Aashma Giri Guragain 💗
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="message">
+
+        <p>
+            My Love,<br><br>
+
+            Happy Girlfriend Day to one of the most special
+            people in my life. 💗✨
+
+            I feel really lucky to have all the little memories
+            we've created together — the random conversations,
+            silly jokes, laughter, and all those moments that
+            somehow become unforgettable. 🥺🫶
+        </p>
+
+        <p>
+            Sometimes the smallest moments become the memories
+            we remember the most. Your smile, your funny
+            conversations, and simply having someone special
+            to share things with can make an ordinary day
+            feel completely different. 🌷💞
+        </p>
+
+        <p>
+            Sanu, I hope you always keep smiling and continue
+            chasing everything you dream about. You deserve
+            happiness, success, peace, and countless beautiful
+            moments. ✨🌸
+        </p>
+
+        <p>
+            Thank you for being part of so many beautiful
+            memories. Here's to more laughter, more silly
+            conversations, more adventures, and more moments
+            worth remembering. 💗🎀
+        </p>
+
+    </div>
+
+    <div class="highlight">
+
+        <h2>
+            HAPPY GIRLFRIEND DAY,<br>
+            MY LOVE! 💗🥹🫶
+        </h2>
+
+    </div>
+
+    <div class="gallery-title">
+        ✨ Our Memories ✨
+    </div>
+
+<div class="gallery">
+
+    <div class="photo middle-photo">
+        <img src="photo.jpg" alt="Memory">
+    </div>
+
+</div>
+    <button
+        class="celebrate"
+        onclick="celebrate()">
+
+        🎉 Make It Rain! 🎉
+
+    </button>
+
+    <!-- MUSIC -->
+
+    <div class="music-box">
+
+        <audio
+            id="birthdaySong"
+            autoplay
+            loop
+            controls
+            preload="auto">
+
+            <source src="song.mp3" type="audio/mpeg">
+
+            Your browser does not support audio.
+
+        </audio>
+
+        <p id="musicStatus">
+            🎵 Preparing your song... 💗
+        </p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =====================================
+   AUTOMATIC MUSIC
+===================================== */
+
+const song =
+    document.getElementById("birthdaySong");
+
+const musicStatus =
+    document.getElementById("musicStatus");
+
+song.volume = 0.7;
+
+
+/*
+   Try to play immediately
+   when the page loads.
+*/
+
+async function playMusic() {
+
+    try {
+
+        await song.play();
+
+        musicStatus.innerHTML =
+            "🎵 Music is playing 💗";
+
+        console.log(
+            "Music started automatically."
+        );
+
+    } catch (error) {
+
+        console.log(
+            "Browser blocked autoplay:",
+            error
+        );
+
+        musicStatus.innerHTML =
+            "🎵 Tap anywhere to start the music 💗";
+
+    }
+}
+
+
+/* Start as soon as page loads */
+
+window.addEventListener(
+    "load",
+    playMusic
+);
+
+
+/*
+   If Chrome blocks autoplay,
+   start it on the first interaction.
+*/
+
+function firstInteraction() {
+
+    song.play()
+        .then(() => {
+
+            musicStatus.innerHTML =
+                "🎵 Music is playing 💗";
+
+        })
+        .catch(() => {});
+
+}
+
+
+document.addEventListener(
+    "click",
+    firstInteraction,
+    { once: true }
+);
+
+document.addEventListener(
+    "touchstart",
+    firstInteraction,
+    { once: true }
+);
+
+document.addEventListener(
+    "keydown",
+    firstInteraction,
+    { once: true }
+);
+
+
+/* =====================================
+   FLOATING HEARTS
+===================================== */
+
+const hearts = [
+    "💗",
+    "💖",
+    "💕",
+    "💞",
+    "✨",
+    "🌸",
+    "🫶"
+];
+
+
+function createHeart() {
+
+    const heart =
+        document.createElement("div");
+
+    heart.className =
+        "floating";
+
+    heart.innerText =
+        hearts[
+            Math.floor(
+                Math.random() * hearts.length
+            )
+        ];
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (Math.random() * 20 + 15) + "px";
+
+    heart.style.animationDuration =
+        (Math.random() * 5 + 6) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+
+        heart.remove();
+
+    }, 12000);
+}
+
+
+setInterval(
+    createHeart,
+    450
+);
+
+
+/* =====================================
+   CONFETTI
+===================================== */
+
+function createConfetti() {
+
+    const confetti =
+        document.createElement("div");
+
+    confetti.className =
+        "confetti";
+
+    const colors = [
+        "#ff247d",
+        "#ff8fbd",
+        "#8d35ff",
+        "#ffffff",
+        "#ffd166",
+        "#7cf5ff"
+    ];
+
+    confetti.style.left =
+        Math.random() * 100 + "vw";
+
+    confetti.style.background =
+        colors[
+            Math.floor(
+                Math.random() * colors.length
+            )
+        ];
+
+    confetti.style.animationDuration =
+        (Math.random() * 3 + 2) + "s";
+
+    confetti.style.width =
+        (Math.random() * 8 + 5) + "px";
+
+    confetti.style.height =
+        (Math.random() * 12 + 5) + "px";
+
+    document.body.appendChild(
+        confetti
+    );
+
+    setTimeout(() => {
+
+        confetti.remove();
+
+    }, 6000);
+}
+
+
+function celebrate() {
+
+    for (
+        let i = 0;
+        i < 180;
+        i++
+    ) {
+
+        setTimeout(
+            createConfetti,
+            i * 8
+        );
+
+    }
+
+}
+
+
+/* Opening celebration */
+
+setTimeout(
+    celebrate,
+    800
+);
+
+</script>
+
+</body>
+</html>
